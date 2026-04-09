@@ -1,0 +1,5 @@
+Mar 28 11:09:55 mephi-2026 nginx[1342]: nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+Mar 28 11:09:55 mephi-2026 nginx[1342]: nginx: configuration file /etc/nginx/nginx.conf test is successful
+Mar 28 11:09:56 mephi-2026 systemd[1]: Started The nginx HTTP and reverse proxy server.
+Mar 28 11:10:02 mephi-2026 nginx[1342]: 127.0.0.1 - - [28/Mar/2026:11:10:02 +0300] "GET / HTTP/1.1" 200 30 "-" "curl/8.6.0"
+Mar 28 11:10:18 mephi-2026 nginx[1342]: 192.168.1.100 - - [28/Mar/2026:11:10:18 +0300] "GET / HTTP/1.1" 200 30 "-" "curl/8.6.0"
